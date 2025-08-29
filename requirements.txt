@@ -1,0 +1,7 @@
+streamlit
+pillow
+numpy
+# Choose ONE of:
+# tensorflow>=2.11.0
+# or a platform-specific tflite-runtime wheel (preferred on edge devices)
+pandas
